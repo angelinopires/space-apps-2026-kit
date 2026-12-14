@@ -1,5 +1,7 @@
 # Space Apps 2026 Kit
 
+> **What this is:** NASA Space Apps Challenge is a global hackathon NASA runs every year. I built this kit as a mentor to help Brazilian teams in the 2026 edition (November 14-15). **It is not an official NASA project.** The event has passed, and the material stays here as a reference for future editions.
+
 **Everything your team needs to build and ship a solution at the NASA Space Apps Challenge 2026, on November 14 and 15.**
 
 This repository has the official hackathon information in one place and a set of AI skills to help with development. A skill is basically a file of instructions you hand to your AI assistant (Claude, ChatGPT, Cursor, Codex and the like). From then on it works the way the file says: picks the challenge with you, settles the visual design in minutes, builds fast and submits within the rules.
